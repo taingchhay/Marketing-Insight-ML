@@ -1,0 +1,12 @@
+# macOS zip leftovers (not data)
+.DS_Store
+__MACOSX/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Private docs (not for the repo)
+reports/
+PROJECT_PHASES.md
+*.docx
