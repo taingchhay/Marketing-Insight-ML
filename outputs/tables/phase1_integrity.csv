@@ -1,0 +1,10 @@
+check,expected,actual,result
+Rows,52924.0,52924.0,PASS
+Unique Transaction_ID,25061.0,25061.0,PASS
+Unique CustomerID,1468.0,1468.0,PASS
+Sum of Quantity,238033.0,238033.0,PASS
+Gross_Value total,4670794.62,4670794.62,PASS
+Delivery_Alloc total,220522.14,220522.14,PASS
+Delivery per txn re-summed,220522.14,220522.14,PASS
+Nulls in new columns,0.0,0.0,PASS
+Invoice total = Gross - Discount + Tax + Delivery,5061245.82,5061245.82,PASS

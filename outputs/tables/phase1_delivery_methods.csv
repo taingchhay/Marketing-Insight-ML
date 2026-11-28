@@ -1,0 +1,4 @@
+method,total_delivery,baseline,check
+Every row (wrong),556635.07,220522.14,FAIL
+First row only,220522.14,220522.14,PASS
+Equal split (used),220522.14,220522.14,PASS
