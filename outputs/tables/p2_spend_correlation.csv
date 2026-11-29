@@ -1,0 +1,4 @@
+Spend,Pearson_r,p_value,r_without_Dec
+Online_Spend,0.853,0.0004,0.818
+Offline_Spend,0.775,0.0031,0.669
+Total_Spend,0.823,0.001,0.763

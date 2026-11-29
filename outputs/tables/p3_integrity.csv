@@ -1,0 +1,9 @@
+check,expected,actual,result
+Rows,1468.0,1468.0,PASS
+CustomerID unique,1468.0,1468.0,PASS
+Sum of Monetary,5061245.82,5061245.82,PASS
+Sum of Frequency,26631.0,26631.0,PASS
+Sum of Total_Quantity,238033.0,238033.0,PASS
+Nulls (all columns),0.0,0.0,PASS
+Recency within 1..365,1468.0,1468.0,PASS
+Coupon_Use_Rate within 0..1,1468.0,1468.0,PASS
