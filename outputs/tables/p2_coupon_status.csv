@@ -1,0 +1,4 @@
+Coupon_Status,Rows,Orders,Revenue,Quantity,Discount,Revenue_%,AOV,Revenue_per_row,Qty_per_row
+Clicked,26926,16371,2752300.89,119760,0.0,54.38,168.12,102.22,4.45
+Not Used,8094,6565,847153.43,35482,0.0,16.74,129.04,104.66,4.38
+Used,17904,12258,1461791.5,82791,310772.46,28.88,119.25,81.65,4.62
